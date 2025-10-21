@@ -1,0 +1,28 @@
+{
+  "estudiantes": [
+    {
+      "id": "1",
+      "nombre": "Ana García",
+      "edad": 22,
+      "carrera": "Ingeniería en Sistemas"
+    },
+    {
+      "id": "2",
+      "nombre": "Carlos López",
+      "edad": 24,
+      "carrera": "Medicina"
+    },
+    {
+      "id": "3",
+      "nombre": "Maria Rodríguez",
+      "edad": 21,
+      "carrera": "Derecho"
+    },
+    {
+      "id": "4",
+      "nombre": "Juan Pérez",
+      "edad": 23,
+      "carrera": "Arquitectura"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfiles de Estudiantes - Práctica SOA</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Perfiles de Estudiantes</h1>
+    <button id="cargarBtn">Cargar Perfiles de Estudiantes</button>
+    <div id="contenedor"></div>
+
+    <script>
+        document.getElementById('cargarBtn').addEventListener('click', function() {
+            fetch('estudiantes.json')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Error al cargar el archivo JSON');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    const contenedor = document.getElementById('contenedor');
+                    contenedor.innerHTML = '';
+                    data.estudiantes.forEach(estudiante => {
+                        const divEstudiante = document.createElement('div');
+                        divEstudiante.className = 'estudiante';
+                        divEstudiante.innerHTML = `
+                            <strong>ID:</strong> ${estudiante.id}<br>
+                            <strong>Nombre:</strong> ${estudiante.nombre}<br>
+                            <strong>Edad:</strong> ${estudiante.edad}<br>
+                            <strong>Carrera:</strong> ${estudiante.carrera}
+                        `;
+                        contenedor.appendChild(divEstudiante);
+                    });
+                })
+                .catch(error => {
+                    document.getElementById('contenedor').innerHTML = '<p>Error: ' + error.message + '</p>';
+                });
+        });
+    </script>
+</body>
+</html>

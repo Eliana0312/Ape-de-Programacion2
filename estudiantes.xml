@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<estudiantes>
+    <estudiante id="1">
+        <nombre>Ana García</nombre>
+        <edad>22</edad>
+        <carrera>Ingeniería en Sistemas</carrera>
+    </estudiante>
+    <estudiante id="2">
+        <nombre>Carlos López</nombre>
+        <edad>24</edad>
+        <carrera>Medicina</carrera>
+    </estudiante>
+    <estudiante id="3">
+        <nombre>Maria Rodríguez</nombre>
+        <edad>21</edad>
+        <carrera>Derecho</carrera>
+    </estudiante>
+    <estudiante id="4">
+        <nombre>Juan Pérez</nombre>
+        <edad>23</edad>
+        <carrera>Arquitectura</carrera>
+    </estudiante>
+</estudiantes>
